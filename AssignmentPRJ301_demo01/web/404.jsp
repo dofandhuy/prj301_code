@@ -71,7 +71,7 @@
     <jsp:include page="Footer.jsp"/>
 
     <!-- JS Scripts -->
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAdWLY_Y6FL7QGW5vcO3zajUEsrKfQPNzI"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key={Nhập Key Google vào đây}"></script>
     <script src="https://www.google.com/jsapi"></script>
     <script src="assets/js/map.js"></script>
     <script src="assets/js/plugins.js"></script>

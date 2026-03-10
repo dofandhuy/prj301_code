@@ -1,0 +1,5 @@
+model\Student.class
+Controller\StudentController.class
+dao\StudentDAO.class
+com\mycompany\jpa_demoweb\JakartaRestConfiguration.class
+com\mycompany\jpa_demoweb\resources\JakartaEE10Resource.class

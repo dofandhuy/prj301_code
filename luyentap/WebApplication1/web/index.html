@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Demo Java Web</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <!--        <h1> Form demo</h1>
+                <form method="POST" action="Demo">
+                    First Name: <input type="text" name="firstname"> <br> 
+                    Last Name: <input type="text" name="lastname"> <br> 
+                    <input name="1"   type="submit" value="Submit 1">  <input name="2"   type="submit" value="Submit 2">
+                </form>-->
+        <form  method="POST" action="Demo">
+            <label for="name">Username:</label><br>
+            <input type="text" name="name"><br>
+            <label for="name">Password:</label><br>
+            <input type="text"  name="pass"><br><br>
+            <!--            <input type="radio" name="acc" value="0"> is Admin <br><br>-->
+            <!--            <input type="radio"  name="acc" value="1"> User<br><br>-->
+            <select name="acc">
+                <option value="0" > Admin </option>
+                <option value="1"> User </option>
+            </select>
+
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

@@ -1,0 +1,117 @@
+/* Sign-in Form */
+#logreg-forms {
+    width: 412px;
+    margin: 10vh auto;
+    background: linear-gradient(135deg, #000428, #004e92); /* Gradient deep ocean */
+    color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+}
+
+#logreg-forms form {
+    width: 100%;
+    max-width: 410px;
+    padding: 20px;
+    margin: auto;
+}
+
+#logreg-forms .form-control {
+    position: relative;
+    box-sizing: border-box;
+    height: auto;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#logreg-forms .form-control:focus {
+    border-color: #ffd166; /* Accent vàng */
+    box-shadow: 0 0 5px #ffd166;
+    z-index: 2;
+}
+
+/* Input */
+#logreg-forms .form-signin input[type="email"],
+#logreg-forms .form-signin input[type="password"] {
+    margin-bottom: 10px;
+}
+
+/* Social login buttons */
+#logreg-forms .social-login {
+    width: 100%;
+    margin: 0 auto 14px auto;
+    text-align: center;
+}
+
+#logreg-forms .social-btn {
+    font-weight: bold;
+    color: #fff;
+    width: 48%;
+    font-size: 0.9rem;
+    padding: 10px;
+    margin: 5px 1%;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+#logreg-forms .facebook-btn {
+    background: #3C589C;
+}
+#logreg-forms .facebook-btn:hover {
+    background: #2d4373;
+}
+
+#logreg-forms .google-btn {
+    background: #DF4B3B;
+}
+#logreg-forms .google-btn:hover {
+    background: #c23321;
+}
+
+/* Links */
+#logreg-forms a {
+    display: block;
+    padding-top: 10px;
+    color: #ffd166; /* Accent vàng */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+#logreg-forms a:hover {
+    color: #06d6a0; /* Accent xanh ngọc */
+}
+
+/* Submit Button */
+#logreg-forms button[type="submit"] {
+    margin-top: 10px;
+    background: #ffd166; /* CTA màu vàng */
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    transition: background 0.3s ease;
+}
+#logreg-forms button[type="submit"]:hover {
+    background: #e0b95c;
+}
+
+/* Mobile */
+@media screen and (max-width:500px) {
+    #logreg-forms {
+        width: 300px;
+    }
+
+    #logreg-forms .social-login {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #logreg-forms .social-btn {
+        font-size: 1.1rem;
+        width: 100%;
+        margin-bottom: 8px;
+    }
+}

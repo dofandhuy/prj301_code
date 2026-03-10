@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"DAO","l":"DAO"},{"p":"Context","l":"DBContext"},{"p":"Entity","l":"Role"},{"p":"Controller","l":"SignInServlet"},{"p":"Entity","l":"User"},{"p":"Service","l":"UserService"}];updateSearchResults();

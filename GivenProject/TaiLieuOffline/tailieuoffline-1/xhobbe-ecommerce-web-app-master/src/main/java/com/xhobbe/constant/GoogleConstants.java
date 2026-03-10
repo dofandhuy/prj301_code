@@ -6,9 +6,9 @@ package com.xhobbe.constant;
  */
 public class GoogleConstants {
     
-  public static String GOOGLE_CLIENT_ID = "968629766334-ib9g601qejl32aqv0sep9dnvklnskt9d.apps.googleusercontent.com";
+  public static String GOOGLE_CLIENT_ID = "{Nhập Google client ID}";
   
-  public static String GOOGLE_CLIENT_SECRET = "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";
+  public static String GOOGLE_CLIENT_SECRET = "{Nhập key vào đây}";
   
   public static String GOOGLE_REDIRECT_URI = "http://localhost:8080/XHobbeWebApp/LoginGoogleHandler";
   
